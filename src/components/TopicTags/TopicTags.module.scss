@@ -1,0 +1,85 @@
+.topicTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+
+  @media (max-width: 768px) {
+    gap: 8px;
+  }
+}
+
+// Match CategoryTabs style
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-text-inverse);
+  border: 1px solid var(--color-border-medium);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+  color: var(--color-text-secondary);
+
+  &:hover {
+    border-color: var(--color-border-dark);
+    background: var(--color-surface-secondary);
+  }
+
+  &.active {
+    background: var(--color-text-primary);
+    color: var(--color-text-inverse);
+    border-color: var(--color-text-primary);
+  }
+
+  @media (max-width: 768px) {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}
+
+// DARK MODE OVERRIDE (match CategoryTabs)
+:global([data-theme='dark']) div[class*='tag'] {
+  background: var(--color-surface) !important;
+  color: var(--color-text-primary) !important;
+  border: 1px solid var(--color-border-dark) !important;
+}
+:global([data-theme='dark']) div[class*='tag']:hover {
+  background: var(--color-surface-secondary) !important;
+  border-color: var(--color-border-light) !important;
+}
+:global([data-theme='dark']) div[class*='tag'].active,
+:global([data-theme='dark']) div[class*='tag'][class*='active'] {
+  background: var(--color-text-primary) !important;
+  color: var(--color-text-inverse) !important;
+  border-color: var(--color-text-primary) !important;
+}
+.topicTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+
+  @media (max-width: 768px) {
+    gap: 8px;
+  }
+}
+
+// ...removed duplicate .tag block...
+
+.name {
+  font-weight: 500;
+}
+
+.count {
+  color: var(--color-text-tertiary);
+  font-size: 12px;
+}
+
+.expand {
+  color: var(--color-text-tertiary);
+  font-size: 12px;
+}
